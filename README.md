@@ -6,7 +6,7 @@ A responsive, zero-dependency business website for **DAIMA COMMUNICATIONS**, a m
 **Website designed and developed by Thomas Hondo Chacha.**
 
 **Live site:** <https://daima-communications-website.vercel.app>  
-**Source repository:** <https://github.com/Pefrika-dev/daima-communications-website>
+**Source repository:** <https://github.com/thomashondochacha/daima-communications-website>
 
 ---
 
@@ -323,3 +323,8 @@ Website designed and developed by **Thomas Hondo Chacha — Software Engineer**.
 Product and brand names belong to their respective owners. Their appearance in the catalogue does not imply dealership, partnership, warranty or endorsement.
 
 For website maintenance questions, use the project handover channel or call `0701 127 577`.
+---
+
+**Author:** Thomas Hondo Chacha — Software Engineer  
+**Website:** https://thomashondochacha.co.ke  
+**Email:** info@thomashondochacha.co.ke
